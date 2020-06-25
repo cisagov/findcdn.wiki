@@ -1,4 +1,4 @@
-### Library Usage
+# Library Usage
 
 Since this library can be installed as a module, the findCDN program can be called from and implemented in your own project allowing you to take advantage of the CDN detection power of findCDN. Simply import into your project and pass your list of domains you wish to analyze. In return, you will receive a json of only domains with a CDN or all domains depending on the option you choose. The status bar and output file options are also allowed too if you wish to utilize those utilities in the tool. 
 
@@ -15,7 +15,7 @@ findCDN.main(
     threads: int = None)
 ```
 
-#### Example
+## Example
 
 ```python
 import findCDN
@@ -31,11 +31,11 @@ for domain in dumped_json['domains']:
   print(f"{domain} has CDNs:\n {dumped_json['domains'][domain]['cdns']}")
 ```
 
-### Inner-Component Usage
+# Inner-Component Usage
 
 If you wish to use inner libraries individually, the following will describe how to use each one:
 
-#### findCDN
+## findCDN
 
 **Method to Use:** `main()` --> `findCDN.main()`
 
@@ -78,7 +78,7 @@ Optional:
 * JSON string of domains with CDNs (str)
 * Count of jobs completed (int)
 
-#### cdnEngine
+## cdnEngine
 
 **Method to Use:** `run_checks()` --> `findCDN.cdnEngine.run_checks()`
 
@@ -114,7 +114,7 @@ Optional:
   Tuple[List[detectCDN.Domain], int, int] # List of domains, count of jobs, error code
   ```
 
-#### detectCDN
+## detectCDN
 
 **Parameters For Classes:**
 
