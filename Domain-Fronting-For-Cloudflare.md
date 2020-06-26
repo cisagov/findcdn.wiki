@@ -1,5 +1,3 @@
-# Domain Fronting For cloudflare.com
-
 **Author:** Pascal-0x90
 
 **Working As of Date (WAD):** 06/23/20
