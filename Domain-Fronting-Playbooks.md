@@ -1,1 +1,1 @@
-This is a stub.
+Please consider adding additional playbooks to the wiki. You can get started with [this template](https://github.com/Pascal-0x90/findCDN/wiki/template.playbook.md).
