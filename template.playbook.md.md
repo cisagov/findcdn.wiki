@@ -6,8 +6,6 @@
 
 **CDN Organization:** Example Corp
 
-**Potential CDN Endpoints:** 127.0.0.1, 192.168.0.1
-
 ## Conditions To meet
 
 In order to front the given domain, the following conditions must be met for
