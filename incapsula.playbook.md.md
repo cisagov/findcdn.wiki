@@ -1,6 +1,6 @@
 # Domain Fronting For Incapsula incapdns.net
 
-- **Author:** Pascal-0x90
+  **Author:** Pascal-0x90
 
   **Working As of Date (WAD):** N/A
 
