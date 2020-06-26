@@ -1,5 +1,3 @@
-# Domain Fronting For Fastly
-
 **Author:** DoctorEww
 
 **Working As of Date (WAD):** 06/24/20
