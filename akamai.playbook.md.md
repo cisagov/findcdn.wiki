@@ -6,8 +6,6 @@
 
 **CDN Organization:** Akamai Technologies
 
-**Potential CDN Endpoints:**
-
 ## Conditions To meet
 
 In order to front the given domain, the following conditions must be met for
