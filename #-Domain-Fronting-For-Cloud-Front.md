@@ -1,5 +1,3 @@
-# Domain Fronting For cloudfront.com
-
 **Author:** DoctorEww
 
 **Working As of Date (WAD):** 06/24/20
