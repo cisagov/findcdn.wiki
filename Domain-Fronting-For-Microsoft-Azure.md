@@ -1,5 +1,3 @@
-# Domain Fronting For Microsoft Azure
-
 **Author:** Pascal-0x90
 
 **Working As of Date (WAD):** 06/24/20
