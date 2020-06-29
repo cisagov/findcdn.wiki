@@ -1,4 +1,4 @@
-In this findCDN Wiki, we will be including information which pertains to:
+In this findcdn Wiki, we will be including information which pertains to:
 * CDN Detection
 * What is Domain Fronting.
 * Research Notes.
