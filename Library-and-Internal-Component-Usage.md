@@ -1,11 +1,11 @@
 # Library Usage
 
-Since this library can be installed as a module, the findCDN program can be called from and implemented in your own project allowing you to take advantage of the CDN detection power of findCDN. Simply import into your project and pass your list of domains you wish to analyze. In return, you will receive a json of only domains with a CDN or all domains depending on the option you choose. The status bar and output file options are also allowed too if you wish to utilize those utilities in the tool. 
+Since this library can be installed as a module, the findcdn program can be called from and implemented in your own project allowing you to take advantage of the CDN detection power of findcdn. Simply import into your project and pass your list of domains you wish to analyze. In return, you will receive a json of only domains with a CDN or all domains depending on the option you choose. The status bar and output file options are also allowed too if you wish to utilize those utilities in the tool. 
 
 The format is as follows:
 
 ```python
-findCDN.main(
+findcdn.main(
     domain_list: list,
     output_path: str = None,
     verbose: bool = False,
@@ -18,12 +18,12 @@ findCDN.main(
 ## Example
 
 ```python
-import findCDN
+import findcdn
 import json
 import sys
 
 domains = ['google.com', 'cisa.gov', 'censys.io', 'yahoo.com', 'pbs.org', 'github.com']
-resp_json, cnt = findCDN.main(domains, output_path="../output", double_in=True, threads=23)
+resp_json, cnt = findcdn.main(domains, output_path="../output", double_in=True, threads=23)
 
 dumped_json = json.loads(resp_json)
 
@@ -35,9 +35,9 @@ for domain in dumped_json['domains']:
 
 If you wish to use inner libraries individually, the following will describe how to use each one:
 
-## findCDN
+## findcdn
 
-**Method to Use:** `main()` --> `findCDN.main()`
+**Method to Use:** `main()` --> `findcdn.main()`
 
 **Parameters:** 
 
@@ -80,7 +80,7 @@ Optional:
 
 ## cdnEngine
 
-**Method to Use:** `run_checks()` --> `findCDN.cdnEngine.run_checks()`
+**Method to Use:** `run_checks()` --> `findcdn.cdnEngine.run_checks()`
 
 **Parameters:**
 
