@@ -1,4 +1,3 @@
-# findcdn
 * [Home](https://github.com/Pascal-0x90/findCDN/wiki)
 * [CDN Detection](https://github.com/Pascal-0x90/findCDN/wiki/CDN-Detection)
 * [Domain Fronting](https://github.com/Pascal-0x90/findCDN/wiki/Domain-Fronting)
