@@ -6,13 +6,16 @@ The format is as follows:
 
 ```python
 findcdn.main(
-    domain_list: list,
-    output_path: str = None,
-    verbose: bool = False,
-    all_domains: bool = False,
-    pbar: bool = False,
-    double_in: bool = False,
-    threads: int = None)
+    domain_list: List[str],  # List of domains to search
+    output_path: str = None,  # if included, output results to JSON
+    verbose: bool = False,  # Verbose mode (more printing!)
+    all_domains: bool = False,  # Includes domains that dont have cdn's in the output
+    interactive: bool = False,  # Includes a progress bar (normally used for command line)
+    double_in: bool = False,  #D ouble the number of tries on a domain to increase accuracy
+    threads: int = THREADS,  # Number of threads to use
+    timeout: int = TIMEOUT,  # How long to wait on a domain
+    user_agent: str = USER_AGENT,  # User Agent to use
+)
 ```
 
 ## Example
@@ -20,15 +23,14 @@ findcdn.main(
 ```python
 import findcdn
 import json
-import sys
 
 domains = ['google.com', 'cisa.gov', 'censys.io', 'yahoo.com', 'pbs.org', 'github.com']
-resp_json, cnt = findcdn.main(domains, output_path="../output", double_in=True, threads=23)
+resp_json = findcdn.main(domains, output_path="output.json", double_in=True, threads=23)
 
 dumped_json = json.loads(resp_json)
 
 for domain in dumped_json['domains']:
-  print(f"{domain} has CDNs:\n {dumped_json['domains'][domain]['cdns']}")
+    print(f"{domain} has CDNs:\n {dumped_json['domains'][domain]['cdns']}")
 ```
 
 # Inner-Component Usage
@@ -62,7 +64,7 @@ Optional:
   ```
 
 * ```python
-  pbar: bool
+  interactive: bool
   ```
 
 * ```python
@@ -72,11 +74,16 @@ Optional:
 * ```python
   threads: int
   ```
+* ```python
+  timeout: int
+  ```
+* ```python
+  user_agent: str
+  ```
 
 **Returns:**
 
 * JSON string of domains with CDNs (str)
-* Count of jobs completed (int)
 
 ## cdnEngine
 
@@ -89,19 +96,23 @@ Required:
 * ```python
   domains: List[str]
   ```
-
+* ```python
+  threads: int
+  ```
+* ```python
+  timeout: int
+  ```
+* ```python
+  user_agent: str
+  ```
 Optional:
 
 * ```python
-  pbar: bool
+  interactive: bool
   ```
 
 * ```python
   verbose: bool
-  ```
-
-* ```python
-  threads: int 
   ```
 
 * ```python
@@ -111,11 +122,11 @@ Optional:
 **Returns:**
 
 * ```python
-  Tuple[List[detectCDN.Domain], int, int] # List of domains, count of jobs, error code
+  Tuple[List[detectCDN.Domain], int, int] # List of domains, count of jobs
   ```
 
 ## detectCDN
-
+**File to Use:** `cdn_check.py` <br>
 **Parameters For Classes:**
 
 * Domain
