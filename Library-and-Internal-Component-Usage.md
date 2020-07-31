@@ -136,36 +136,6 @@ Optional:
     url: str
     ```
 
-  Optional:
-
-  * ```python
-    ip: List[str]
-    ```
-
-  * ```python
-    cnames: List[str]
-    ```
-
-  * ```python
-    cdns: List[str]
-    ```
-
-  * ```pythnon
-    cdns_by_name: List[str]
-    ```
-
-  * ```python
-    namsrvs: List[str]
-    ```
-
-  * ```python
-    headers: List[str]
-    ```
-
-  * ```python
-    whois_data: List[str]
-    ```
-
 * cdnCheck 
   No parameters required
 
